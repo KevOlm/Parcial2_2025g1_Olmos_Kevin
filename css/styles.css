@@ -1,0 +1,156 @@
+:root{
+  --brand:#0d6efd;
+  --accent:#0b5ed7;
+  --muted:#6c757d;
+  --bg:#f8f9fa;
+  --text:#212529;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+  color:var(--text);
+  background:var(--bg);
+  margin:0;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+
+/* Contenedor que hace que el contenido principal ocupe la vista completa debajo del header */
+.site-wrapper{
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+}
+
+/* Header / Navbar */
+.brand-logo{
+  font-weight:700;
+  letter-spacing:0.6px;
+  color:var(--brand);
+  text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+}
+.brand-logo img{height:36px; margin-right:8px}
+
+/* Banner/hero */
+.hero{
+  width:100%;
+  min-height:44vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:flex-start;
+  padding:2rem 1rem;
+  background:linear-gradient(180deg, rgba(13,110,253,0.08), rgba(13,110,253,0.02));
+}
+.hero .cta{margin-top:1rem}
+
+/* Presentación */
+.presentation{
+  padding:1.25rem;
+  display:flex;
+  gap:1rem;
+  flex-direction:column;
+  align-items:stretch;
+}
+
+/* Sección de contacto rápido */
+.quick-contact{
+  padding:1.25rem;
+  display:flex;
+  gap:1rem;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+/* Footer */
+footer.site-footer{
+  background:#0f1724;
+  color:#fff;
+  padding:1rem;
+  margin-top:auto;
+}
+footer .social a{color:#fff; margin-right:12px; text-decoration:none; opacity:.9}
+
+/* Services cards grid */
+.services-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:1rem;
+  padding:1rem;
+}
+
+/* Projects list (mobile-first: stacked) */
+.project{
+  background:#fff;
+  border-radius:.5rem;
+  box-shadow:0 2px 8px rgba(0,0,0,0.05);
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  gap:0;
+  margin-bottom:1rem;
+}
+.project .project-inner{
+  display:flex;
+  flex-direction:column;
+}
+.project img{width:100%; object-fit:cover; height:200px}
+
+/* About - carousel profiles */
+.profile-card{
+  background:#fff;
+  padding:1rem;
+  border-radius:.5rem;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+}
+.profile-card img{width:140px;height:140px; object-fit:cover; border-radius:50%; margin-bottom:.75rem}
+
+/* Contact form */
+.contact-wrap{
+  display:flex;
+  flex-direction:column;
+  gap:1rem;
+  padding:1rem;
+  background:#fff;
+  border-radius:.5rem;
+  box-shadow:0 2px 8px rgba(0,0,0,0.04);
+}
+.form-error {
+  border-color:#dc3545 !important;
+  box-shadow:0 0 0 .15rem rgba(220,53,69,0.15);
+}
+
+/* Responsive (from md up) */
+@media(min-width:768px){
+  .hero{min-height:56vh; padding:3rem 2rem}
+  .presentation{flex-direction:row; align-items:center}
+  .presentation .text{flex:1}
+  .presentation .media{flex:1; display:flex; justify-content:center}
+  .services-grid{grid-template-columns:repeat(3,1fr); padding:1.5rem}
+  .project{margin:1rem 0}
+  .project .project-inner{
+    flex-direction:row;
+    align-items:stretch;
+  }
+  .project img{width:40%; height:auto}
+  .project .project-body{padding:1rem; width:60%}
+  .profile-card{flex-direction:row; text-align:left; gap:1rem; align-items:center}
+  .profile-card img{margin-bottom:0}
+}
+
+/* Desktop wide */
+@media(min-width:1200px){
+  .services-grid{grid-template-columns:repeat(3,1fr); gap:1.25rem; padding:2rem}
+  .hero{padding:4rem 3rem}
+}
