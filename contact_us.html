@@ -1,143 +1,102 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>CoderHub.run — Contacto</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CoderHub.run — Contacto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="icon" href="./img/1_logo.png" type="image/png">
 </head>
+
 <body>
-  <div class="site-wrapper">
-    <header>
-      <nav class="navbar navbar-expand-md navbar-light bg-white shadow-sm">
-        <div class="container">
-          <a class="brand-logo" href="index.html">
-            <img src="https://via.placeholder.com/80x36?text=CH" alt="CoderHub.run logo">
-            <span>CoderHub.run</span>
-          </a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="mainNav">
-            <ul class="navbar-nav ms-auto">
-              <li class="nav-item"><a class="nav-link" href="about_us.html">Nosotros</a></li>
-              <li class="nav-item"><a class="nav-link" href="services.html">Servicios</a></li>
-              <li class="nav-item"><a class="nav-link" href="projects.html">Proyectos</a></li>
-              <li class="nav-item"><a class="nav-link" href="contact_us.html">Contacto</a></li>
-            </ul>
-          </div>
-        </div>
-      </nav>
-    </header>
+    <div class="site-wrapper">
+        <header>
+            <nav class="navbar navbar-expand-md navbar-light bg-white shadow-sm">
+                <div class="container">
+                    <a class="brand-logo" href="index.html">
+                        <img src="./img/1_logo.png" alt="CoderHub.run logo">
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="mainNav">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item"><a class="nav-link" href="about_us.html">Nosotros</a></li>
+                            <li class="nav-item"><a class="nav-link" href="services.html">Servicios</a></li>
+                            <li class="nav-item"><a class="nav-link" href="projects.html">Proyectos</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact_us.html">Contacto</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
 
-    <main class="container py-4">
-      <h1>Contacto</h1>
-      <p>Completa el formulario y nos pondremos en contacto.</p>
-
-      <section class="row">
-        <div class="col-12 col-md-6 mb-3">
-          <form id="contactForm" class="contact-wrap" novalidate>
-            <div class="mb-2">
-              <label for="name" class="form-label">Nombre</label>
-              <input type="text" id="name" class="form-control" placeholder="Tu nombre">
+        <main class="container py-4">
+            <div class="container2">
+                <h1 id="text_contact" class="text_typing">Contacto</h1>
             </div>
-            <div class="mb-2">
-              <label for="email" class="form-label">Correo</label>
-              <input type="email" id="email" class="form-control" placeholder="tu@correo.com">
+            <p>Completa el formulario y nos pondremos en contacto.</p>
+
+            <section class="row">
+                <div class="col-12 col-md-6 mb-3">
+                    <form id="contactForm" class="contact-wrap" novalidate>
+                        <div class="mb-2">
+                            <label for="name" class="form-label">Nombre</label>
+                            <input type="text" id="name" class="form-control" placeholder="Tu nombre">
+                        </div>
+                        <div class="mb-2">
+                            <label for="email" class="form-label">Correo</label>
+                            <input type="email" id="email" class="form-control" placeholder="tu@correo.com">
+                        </div>
+                        <div class="mb-2">
+                            <label for="subject" class="form-label">Asunto</label>
+                            <input type="text" id="subject" class="form-control" placeholder="Asunto">
+                        </div>
+                        <div class="mb-2">
+                            <label for="message" class="form-label">Mensaje</label>
+                            <textarea id="message" class="form-control" rows="5"
+                                placeholder="Escribe tu mensaje"></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="btn btn-primary">Enviar</button>
+                        </div>
+                    </form>
+                </div>
+
+                <aside class="col-12 col-md-6">
+                    <h4>Ubicación</h4>
+                    <p>Estamos ubicados en Florencia, Caquetá, Colombia.</p>
+                    <div class="ratio ratio-4x3">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3977.103399148493!2d-75.6131!3d1.6174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e240f5b6f1f11b5%3A0xaaaaaaa!2sFlorencia%2C%20Caquet%C3%A1%2C%20Colombia!5e0!3m2!1ses!2sco!4v1694621000000"
+                            width="600" height="450" style="border:0; border-radius: 10%;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </aside>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+                <div class="contact-info">
+                    <strong>CoderHub.run®</strong><br>
+                    <span>Tel: +57 320 000 0000</span><br>
+                    <span>Email: hola@coderhub.run</span>
+                </div>
+                <div class="social mt-2 mt-md-0">
+                    <a href="#" aria-label="facebook">Facebook</a>
+                    <a href="#" aria-label="twitter">Twitter</a>
+                    <a href="#" aria-label="github">GitHub</a>
+                </div>
             </div>
-            <div class="mb-2">
-              <label for="subject" class="form-label">Asunto</label>
-              <input type="text" id="subject" class="form-control" placeholder="Asunto">
-            </div>
-            <div class="mb-2">
-              <label for="message" class="form-label">Mensaje</label>
-              <textarea id="message" class="form-control" rows="5" placeholder="Escribe tu mensaje"></textarea>
-            </div>
-            <div>
-              <button type="submit" class="btn btn-primary">Enviar</button>
-            </div>
-          </form>
-        </div>
+        </footer>
+    </div>
 
-        <aside class="col-12 col-md-6">
-          <h4>Ubicación</h4>
-          <p>Estamos ubicados en Florencia, Caquetá, Colombia.</p>
-          <!-- Google Maps embed - ubicación aproximada en Florencia, Caquetá -->
-          <div class="ratio ratio-4x3">
-            <iframe
-              src="https://www.google.com/maps?q=Florencia%2C+Caquet%C3%A1%2C+Colombia&z=14&output=embed"
-              style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-          </div>
-        </aside>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
-        <div class="contact-info">
-          <strong>CoderHub.run</strong><br>
-          <span>Tel: +57 320 000 0000</span><br>
-          <span>Email: hola@coderhub.run</span>
-        </div>
-        <div class="social mt-2 mt-md-0">
-          <a href="#" aria-label="facebook">Facebook</a>
-          <a href="#" aria-label="twitter">Twitter</a>
-          <a href="#" aria-label="github">GitHub</a>
-        </div>
-      </div>
-    </footer>
-  </div>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Validación simple: marca los campos vacíos con borde rojo -->
-  <script>
-    (function(){
-      const form = document.getElementById('contactForm');
-      const fields = ['name','email','subject','message'];
-
-      function markError(el, error){
-        if(error) el.classList.add('form-error'); else el.classList.remove('form-error');
-      }
-
-      form.addEventListener('submit', function(e){
-        e.preventDefault();
-        let hasError = false;
-        fields.forEach(id=>{
-          const el = document.getElementById(id);
-          const val = (el.value || '').trim();
-          if(!val){
-            markError(el, true);
-            hasError = true;
-          } else {
-            markError(el, false);
-          }
-          // validación básica de correo
-          if(id === 'email' && val){
-            const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-            if(!re.test(val)){ markError(el, true); hasError = true; }
-          }
-        });
-
-        if(hasError){
-          // si hay error, no se envía. Los campos vacíos aparecen con borde rojo.
-          // podrías también mostrar un mensaje aquí.
-          return;
-        }
-
-        // Aquí iría la llamada AJAX o fetch para enviar los datos al servidor.
-        // Por ahora mostramos un mensaje de éxito simple.
-        alert('Formulario validado. (En producción aquí se enviaría al servidor.)');
-        form.reset();
-      });
-
-      // Remover resaltado al escribir
-      fields.forEach(id=>{
-        const el = document.getElementById(id);
-        el.addEventListener('input', ()=> markError(el, !el.value.trim()));
-      });
-    })();
-  </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/formulario_contact_us.js"></script>
 </body>
+
 </html>
